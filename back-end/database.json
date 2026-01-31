@@ -1,0 +1,179 @@
+{
+  "students": [
+    {
+      "id": 1769766476724,
+      "name": "Rohan Sharma",
+      "grade": "5B",
+      "parentName": "Mr. Sharma",
+      "status": "At Home"
+    }
+  ],
+  "attendance": [],
+  "alerts": [
+    {
+      "id": 1769805380479,
+      "studentName": "Rohan Sharma",
+      "message": "Emergency SOS Button Pressed via Frontend",
+      "timestamp": "31/1/2026, 2:06:20 am"
+    },
+    {
+      "id": 1769803725861,
+      "studentName": "Rohan Sharma",
+      "message": "Emergency SOS Button Pressed via Frontend",
+      "timestamp": "31/1/2026, 1:38:45 am"
+    },
+    {
+      "id": 1769801807171,
+      "studentName": "Rohan Sharma",
+      "message": "Emergency SOS Button Pressed via Frontend",
+      "timestamp": "31/1/2026, 1:06:47 am"
+    },
+    {
+      "id": 1769799828918,
+      "studentName": "Rohan Sharma",
+      "message": "Emergency SOS Button Pressed via Frontend",
+      "timestamp": "31/1/2026, 12:33:48 am"
+    },
+    {
+      "id": 1769799789580,
+      "studentName": "Rohan Sharma",
+      "message": "Emergency SOS Button Pressed via Frontend",
+      "timestamp": "31/1/2026, 12:33:09 am"
+    },
+    {
+      "id": 1769799509976,
+      "studentName": "Rohan Sharma",
+      "message": "Emergency SOS Button Pressed via Frontend",
+      "timestamp": "31/1/2026, 12:28:29 am"
+    },
+    {
+      "id": 1769797304099,
+      "studentName": "Rohan Sharma",
+      "message": "Emergency SOS Button Pressed via Frontend",
+      "timestamp": "30/1/2026, 11:51:44 pm"
+    },
+    {
+      "id": 1769795221058,
+      "studentName": "Rohan",
+      "message": "SOS Triggered!",
+      "timestamp": "30/1/2026, 11:17:01 pm"
+    },
+    {
+      "id": 1769795216506,
+      "studentName": "Rohan",
+      "message": "SOS Triggered!",
+      "timestamp": "30/1/2026, 11:16:56 pm"
+    },
+    {
+      "id": 1769773507299,
+      "type": "EMERGENCY",
+      "studentName": "Rohan Sharma",
+      "message": "Bus Stopped - Medical Assistance Needed",
+      "timestamp": "30/1/2026, 5:15:07 pm",
+      "resolved": false
+    }
+  ],
+  "chatHistory": [
+    {
+      "user": "Where is the bus?",
+      "bot": "The bus is currently at Lat: 28.7041, Lng: 77.1025. Speed: 45 km/h.",
+      "timestamp": "30/1/2026, 5:34:15 pm"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "30/1/2026, 8:18:05 pm"
+    },
+    {
+      "user": "how are you",
+      "bot": "I'm sorry, I didn't quite catch that. Try asking 'Where is the bus?' or 'Status of my child'.",
+      "timestamp": "30/1/2026, 8:18:15 pm"
+    },
+    {
+      "user": "where is the bus",
+      "bot": "The bus is currently at Lat: 28.7041, Lng: 77.1025. Speed: 45 km/h.",
+      "timestamp": "30/1/2026, 11:52:01 pm"
+    },
+    {
+      "user": "driver",
+      "bot": "The driver for today is Mr. Ramesh. You can reach him at +91-9876543210.",
+      "timestamp": "30/1/2026, 11:52:08 pm"
+    },
+    {
+      "user": "next stoping",
+      "bot": "I'm sorry, I didn't quite catch that. Try asking 'Where is the bus?' or 'Status of my child'.",
+      "timestamp": "30/1/2026, 11:52:21 pm"
+    },
+    {
+      "user": "status",
+      "bot": "Rohan Sharma is currently: At Home.",
+      "timestamp": "30/1/2026, 11:52:29 pm"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 12:02:17 am"
+    },
+    {
+      "user": "where is the bus",
+      "bot": "The bus is currently at Lat: 28.7041, Lng: 77.1025. Speed: 45 km/h.",
+      "timestamp": "31/1/2026, 12:23:29 am"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 12:25:56 am"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 12:28:57 am"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 12:34:26 am"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 1:07:10 am"
+    },
+    {
+      "user": "where is the bus",
+      "bot": "The bus is currently at Lat: 28.7041, Lng: 77.1025. Speed: 45 km/h.",
+      "timestamp": "31/1/2026, 1:07:34 am"
+    },
+    {
+      "user": "driver",
+      "bot": "The driver for today is Mr. Ramesh. You can reach him at +91-9876543210.",
+      "timestamp": "31/1/2026, 1:08:07 am"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 1:42:00 am"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 2:00:06 am"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 2:06:07 am"
+    },
+    {
+      "user": "hi",
+      "bot": "Hello! I am SafeBot. I can help you track the bus or contact the driver.",
+      "timestamp": "31/1/2026, 2:43:49 am"
+    }
+  ],
+  "busLocation": {
+    "lat": 28.7041,
+    "lng": 77.1025,
+    "speed": "45 km/h",
+    "lastUpdated": "30/1/2026, 5:10:33 pm"
+  }
+}

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart School Bus | Safe & Secure</title>
+
+    <!-- Google Fonts: 'Poppins' for a modern tech look -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons (Free CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Our Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAV BAR -->
+<nav class="navbar">
+    <div class="logo">
+        <i class="fa-solid fa-bus"></i> SafeBus<span class="dot">.ai</span>
+    </div>
+</nav>
+
+<!-- LANDING PAGE SECTION -->
+<section id="landing" class="full-screen-center">
+    <div class="glass-card hero-card">
+        <div class="hero-content">
+            <h1>Next-Gen <br> <span class="highlight">School Safety</span></h1>
+            <p>Real-time bus tracking, AI-powered attendance, and instant emergency alerts. Peace of mind for parents and schools.</p>
+            
+            <button class="btn-primary" onclick="showLogin()">
+                Get Started <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+        
+        <!-- Decorative Icon/Illustration -->
+        <div class="hero-visual">
+            <i class="fa-solid fa-shield-halved huge-icon"></i>
+        </div>
+    </div>
+</section>
+
+<!-- PLACEHOLDERS FOR FUTURE SECTIONS (Keep these empty for now) -->
+<!-- LOGIN PAGE SECTION -->
+<section id="login" class="hidden full-screen-center">
+    <div class="glass-card login-card">
+        
+        <!-- Back Button (Good UX) -->
+        <button class="back-btn" onclick="showLanding()">
+            <i class="fa-solid fa-arrow-left"></i> Back
+        </button>
+
+        <div class="login-header">
+            <h2>Welcome Back</h2>
+            <p>Enter your parent credentials to track your child.</p>
+        </div>
+
+        <form onsubmit="handleLogin(event)">
+            <div class="input-group">
+                <i class="fa-solid fa-envelope input-icon"></i>
+                <input type="email" placeholder="Parent Email" required value="parent@school.com">
+            </div>
+
+            <div class="input-group">
+                <i class="fa-solid fa-lock input-icon"></i>
+                <input type="password" placeholder="Password" required value="123456">
+            </div>
+
+            <button type="submit" class="btn-primary full-width">
+                Login to Dashboard
+            </button>
+        </form>
+
+        <p class="login-footer">Forgot Password? <span class="highlight">Contact School Admin</span></p>
+    </div>
+</section>
+<!-- DASHBOARD SECTION -->
+<section id="dashboard" class="hidden">
+    
+    <!-- Dashboard Header -->
+    <!-- Dashboard Header -->
+<div class="dash-header">
+    <div class="user-info">
+        <h2>Hello, Mr. Sharma 👋</h2>
+        <p>Tracking: <span class="highlight">Rohan (Grade 5B)</span></p>
+    </div>
+    
+    <!-- UPDATED BUTTON SECTION -->
+    <div class="header-buttons">
+        <button class="btn-emergency" onclick="triggerSOS()">
+            <i class="fa-solid fa-triangle-exclamation"></i> SOS
+        </button>
+        <button class="btn-logout" onclick="logout()">
+            <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </button>
+    </div>
+</div>
+
+    <!-- Stats Cards (Quick Overview) -->
+    <!-- THE COMPLETE STATS GRID (All 7 Safety Cards) -->
+<div class="stats-grid">
+    <!-- 1. Current Status -->
+    <div class="glass-card stat-card safe">
+        <div class="stat-icon-box"><i class="fa-solid fa-user-shield"></i></div>
+        <div class="stat-info">
+            <h3>Status</h3>
+            <p id="status-text">On the Bus</p>
+        </div>
+    </div>
+
+    <!-- 2. ETA Home -->
+    <div class="glass-card stat-card">
+        <div class="stat-icon-box"><i class="fa-solid fa-clock"></i></div>
+        <div class="stat-info">
+            <h3>ETA Home</h3>
+            <p>15 Mins</p>
+            <small id="traffic-prediction" style="color: #666;"><i class="fa-solid fa-microchip"></i> AI: Traffic clearing</small>
+        </div>
+    </div>
+
+    <!-- 3. Bus Speed -->
+    <div class="glass-card stat-card">
+        <div class="stat-icon-box"><i class="fa-solid fa-gauge-high"></i></div>
+        <div class="stat-info">
+            <h3>Bus Speed</h3>
+            <p>45 km/h</p>
+        </div>
+    </div>
+
+    <!-- 4. Driver Trust Score -->
+    <div class="glass-card stat-card driver-safety">
+        <div class="stat-icon-box" id="safety-icon-box"><i class="fa-solid fa-star"></i></div>
+        <div class="stat-info">
+            <h3>Driver Trust</h3>
+            <p id="trust-score">98%</p>
+            <small id="trust-label" style="color: #00b894;">Safe Driving</small>
+        </div>
+    </div>
+
+    <!-- 5. Bio-Shield Health -->
+    <div class="glass-card stat-card bio-shield">
+        <div class="stat-icon-box"><i class="fa-solid fa-wind"></i></div>
+        <div class="stat-info">
+            <h3>Air Quality</h3>
+            <p id="air-quality">Excellent</p>
+            <small id="co2-level" style="color: #00b894;">CO2: 400ppm</small>
+        </div>
+    </div>
+
+    <!-- NEW 6. AI Mood Detection -->
+    <div class="glass-card stat-card mood-card">
+        <div class="stat-icon-box"><i class="fa-solid fa-face-smile"></i></div>
+        <div class="stat-info">
+            <h3>Child Wellbeing</h3>
+            <p id="mood-status">Happy</p>
+            <small id="mood-detail" style="color: #00b894;">Confidence: 94%</small>
+        </div>
+    </div>
+
+    <!-- NEW 7. SafePass™ Handover Status -->
+    <div class="glass-card stat-card handover-card">
+        <div class="stat-icon-box"><i class="fa-solid fa-key"></i></div>
+        <div class="stat-info">
+            <h3>SafePass™ Auth</h3>
+            <p id="handover-status">Standby</p>
+            <button id="auth-btn" onclick="triggerHandover()" style="margin-top:5px; padding:2px 10px; border-radius:10px; border:1px solid var(--primary-color); background:none; color:var(--primary-color); font-size:0.7rem; cursor:pointer;">Authenticate Now</button>
+        </div>
+    </div>
+</div>
+
+    <!-- Main Content Grid (Map + Logs) -->
+    <div class="dashboard-main">
+        <!-- Left: Map Container -->
+        <!-- Left: Map Container -->
+<div class="glass-card map-container">
+    <div class="glass-card vision-container">
+    <div class="map-header">
+        <h3><i class="fa-solid fa-eye"></i> On-Board AI Vision</h3>
+        <span class="status-pill active" style="background: #00ff00; color: black; padding: 2px 8px; border-radius: 5px; font-size: 0.7rem; font-weight: bold;">AI ANALYZING</span>
+    </div>
+    
+    <div class="vision-feed">
+        <div class="camera-bg"></div>
+        <div class="ai-detection-box">
+            <div class="scanner-line"></div>
+            <div class="corner top-left"></div>
+            <div class="corner top-right"></div>
+            <div class="corner bottom-left"></div>
+            <div class="corner bottom-right"></div>
+            <div class="identity-tag">STUDENT: ROHAN • ID VERIFIED</div>
+        </div>
+        <div class="ai-overlay">
+            <p><i class="fa-solid fa-person-walking"></i> Motion Detected</p>
+            <p><i class="fa-solid fa-face-smile"></i> Face Match: 98.4%</p>
+        </div>
+    </div>
+</div>
+<div class="map-header">
+        <h3><i class="fa-solid fa-map-location-dot"></i> Live Bus Tracking</h3>
+        <span class="live-badge">LIVE</span>
+    </div>
+    
+    <!-- The Map View -->
+    <div class="map-view">
+        <!-- Background Map Image -->
+        <div class="map-bg"></div>
+        
+        <!-- The Route Line (Visual path) -->
+        <svg class="route-line" width="100%" height="100%">
+            <path d="M 50 150 Q 150 50 300 150 T 550 150" fill="transparent" stroke="#4facfe" stroke-width="5" stroke-dasharray="10"/>
+        </svg>
+
+        <!-- Locations -->
+        <div class="location-marker school" title="School">
+            <i class="fa-solid fa-school"></i>
+        </div>
+        <div class="location-marker home" title="Home">
+            <i class="fa-solid fa-house-chimney"></i>
+        </div>
+
+        <!-- The Moving Bus -->
+        <div class="bus-marker">
+            <div class="bus-body">
+                <i class="fa-solid fa-bus-simple"></i>
+            </div>
+            <div class="pulse-ring"></div>
+            <div class="info-bubble">
+                Stop #4 <br> <small>2 mins away</small>
+            </div>
+        </div>
+    </div>
+</div>
+
+        <!-- Right: Attendance Log -->
+        <!-- Right: Attendance Log -->
+<div class="glass-card log-container">
+    <h3><i class="fa-solid fa-clipboard-check"></i> Today's Activity</h3>
+    
+    <div class="timeline">
+        <!-- Event 1: Morning Pickup -->
+        <div class="timeline-item completed">
+            <div class="time-col">07:30 AM</div>
+            <div class="marker-col">
+                <div class="dot"></div>
+                <div class="line"></div>
+            </div>
+            <div class="info-col">
+                <h4>Bus Picked Up</h4>
+                <p>Bus #42 • Driver: Ramesh</p>
+            </div>
+        </div>
+
+        <!-- Event 2: School Reached -->
+        <div class="timeline-item completed">
+            <div class="time-col">08:15 AM</div>
+            <div class="marker-col">
+                <div class="dot"></div>
+                <div class="line"></div>
+            </div>
+            <div class="info-col">
+                <h4>Reached School</h4>
+                <p>Gate 2 Entry</p>
+            </div>
+        </div>
+
+        <!-- Event 3: Afternoon Pickup (Current) -->
+        <div class="timeline-item active">
+            <div class="time-col">03:30 PM</div>
+            <div class="marker-col">
+                <div class="dot pulse-dot"></div>
+                <div class="line"></div>
+            </div>
+            <div class="info-col">
+                <h4>Boarded Bus</h4>
+                <p>Returning Home...</p>
+            </div>
+        </div>
+
+        <!-- Event 4: Expected Drop -->
+        <div class="timeline-item future">
+            <div class="time-col">04:15 PM</div>
+            <div class="marker-col">
+                <div class="dot"></div>
+            </div>
+            <div class="info-col">
+                <h4>Expected Drop</h4>
+                <p>Near City Park</p>
+            </div>
+        </div>
+    </div>
+</div>
+    </div>
+
+</section>
+
+    <!-- Our Custom JavaScript -->
+    <!-- FLOATING CHAT WIDGET -->
+<div id="chat-widget">
+    
+    <!-- The Chat Window (Hidden by default) -->
+    <div id="chat-window" class="glass-card hidden">
+        <div class="chat-header">
+            <span><i class="fa-solid fa-robot"></i> SafeBot AI</span>
+            <button onclick="toggleChat()" class="close-chat">&times;</button>
+        </div>
+        
+        <div class="chat-messages" id="chat-messages">
+            <!-- Initial Bot Message -->
+            <div class="message bot">
+                <p>Hello! I am SafeBot. Ask me "Where is the bus?" or "Call driver".</p>
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <input type="text" id="user-input" placeholder="Type a message..." onkeypress="handleEnter(event)">
+            <button onclick="sendMessage()"><i class="fa-solid fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <!-- The Floating Button (Always visible) -->
+    <button id="chat-toggle-btn" onclick="toggleChat()">
+        <i class="fa-solid fa-comment-dots"></i>
+    </button>
+</div>
+    <!-- EMERGENCY OVERLAY (Hidden by default) -->
+<div id="sos-overlay" class="hidden">
+    <div class="sos-box">
+        <i class="fa-solid fa-bell fa-shake"></i>
+        <h2>🚨 SOS ALERT SENT 🚨</h2>
+        <p>School Admin & Police have been notified.</p>
+        <p>Live Location Shared with Authorities.</p>
+        <br>
+        <button onclick="closeSOS()">Dismiss</button>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
